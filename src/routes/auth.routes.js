@@ -1,0 +1,13 @@
+const express = require('express');
+const router = express.Router();
+const { uploadContent } = require('../controllers/content.controller');
+
+const authController = require('../controllers/auth.controller');
+
+// Register
+router.post('/register', authController.register);
+
+// Login
+router.post('/login', authController.login);
+
+module.exports = router;
